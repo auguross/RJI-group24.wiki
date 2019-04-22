@@ -5,11 +5,16 @@ State of our System: As of right now you can upload as many pictures as you want
 What is not done: Currently, all the user is doing is uploading photos and looking at them. We are still working on calling the classifier from our code (Sophie came in on friday for some help on that). The download button has not been implemented yet, the only thing we are missing is the button, since we already have the search done. Once you search for the set of photos that you want, the user will be able to download that one’s that are displayed. We still have to make a login and create user page, but we have that from previous projects so we left it out till the end just to make testing a little easier. 
 
 ERD---
-![ERD]() 
+![ERD](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/Screen%20Shot%202019-04-22%20at%202.48.00%20PM.png) 
 
 
 Design Document--
 <https://github.com/computationalmystic/RJI-group24/blob/master/DesignDocument(2).md>
+
+Usecasae Images--
+![Upload Usecase](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/UploadingPicUseCaseDiagram.jpg)
+![Download Usecase](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/DownloadPicUSeCaseDiagram.jpg)
+![Search Usecase](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/SearchGradedPhotos.jpg)
 
 Mockup of full Visual Design-- 
 ![Tabs](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/Screen%20Shot%202019-04-22%20at%202.28.22%20PM.png)
@@ -46,6 +51,13 @@ photoGrader.php
 view.php
 Updated code can be found here. 
 <https://github.com/computationalmystic/RJI-group24/tree/master/Code>
+
+
+Identify appropriate unit tests that should be created
+Uploading multiple photos at a time (has problems uploading too many photos if internet speed is not good).
+Grading the photos using the idealo image-quality-assessment.
+Searching for graded photos depending on their score. 
+
 
 
 
