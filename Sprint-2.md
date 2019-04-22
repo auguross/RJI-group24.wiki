@@ -20,11 +20,11 @@ Mockup of full Visual Design--
 
 ![SearchResults](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/Screen%20Shot%202019-04-22%20at%202.31.03%20PM.png)
 
-![]()
+![Delete](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/Screen%20Shot%202019-04-22%20at%202.31.51%20PM.png)
 
-![]()
+![DeleteSuccess](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/Screen%20Shot%202019-04-22%20at%202.32.37%20PM.png)
 
-![]()
+![About](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/Screen%20Shot%202019-04-22%20at%202.32.57%20PM.png)
 
 Database Schema
 <https://github.com/computationalmystic/RJI-group24/blob/master/Code/RJI24.sql>
