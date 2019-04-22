@@ -11,7 +11,7 @@ ERD---
 Design Document--
 <https://github.com/computationalmystic/RJI-group24/blob/master/DesignDocument(2).md>
 
-Usecasae Images--
+Usecase Images--
 ![Upload Usecase](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/UploadingPicUseCaseDiagram.jpg)
 ![Download Usecase](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/DownloadPicUSeCaseDiagram.jpg)
 ![Search Usecase](https://github.com/computationalmystic/RJI-group24/blob/master/Pictures/SearchGradedPhotos.jpg)
